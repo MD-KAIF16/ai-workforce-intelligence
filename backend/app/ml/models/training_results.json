@@ -1,0 +1,85 @@
+{
+  "best_model": "XGBoost",
+  "model_results": {
+    "Random Forest": {
+      "mae": 2.5139,
+      "rmse": 3.1935,
+      "r2": 0.9306,
+      "cv_mean": 0.9292,
+      "cv_std": 0.0046
+    },
+    "XGBoost": {
+      "mae": 2.4464,
+      "rmse": 3.0827,
+      "r2": 0.9353,
+      "cv_mean": 0.9323,
+      "cv_std": 0.004
+    },
+    "Gradient Boosting": {
+      "mae": 2.4642,
+      "rmse": 3.0986,
+      "r2": 0.9346,
+      "cv_mean": 0.9323,
+      "cv_std": 0.0041
+    }
+  },
+  "impact_r2": 0.8726,
+  "feature_importance": [
+    {
+      "feature": "productivity_ratio",
+      "importance": 6.646486282348633
+    },
+    {
+      "feature": "output_quality",
+      "importance": 3.371095895767212
+    },
+    {
+      "feature": "user_satisfaction",
+      "importance": 2.2037405967712402
+    },
+    {
+      "feature": "reuse_rate",
+      "importance": 1.3022292852401733
+    },
+    {
+      "feature": "prompt_efficiency",
+      "importance": 0.4858132302761078
+    },
+    {
+      "feature": "time_saved",
+      "importance": 0.20535887777805328
+    },
+    {
+      "feature": "tokens_used",
+      "importance": 0.15897344052791595
+    },
+    {
+      "feature": "session_duration",
+      "importance": 0.12437065690755844
+    },
+    {
+      "feature": "cost_efficiency",
+      "importance": 0.10519281774759293
+    },
+    {
+      "feature": "cost",
+      "importance": 0.07532107084989548
+    },
+    {
+      "feature": "prompt_length",
+      "importance": 0.0730857253074646
+    },
+    {
+      "feature": "prompt_category",
+      "importance": 0.05701185762882233
+    },
+    {
+      "feature": "department",
+      "importance": 0.03147375211119652
+    },
+    {
+      "feature": "ai_model",
+      "importance": 0.017661279067397118
+    }
+  ]
+}

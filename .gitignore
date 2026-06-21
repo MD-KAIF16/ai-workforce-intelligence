@@ -1,0 +1,25 @@
+# Frontend
+
+frontend/node_modules/
+frontend/.next/
+frontend/.env.local
+
+# Backend
+
+backend/**pycache**/
+*.pyc
+
+# Environment
+
+.env
+.env.local
+.env.*
+
+# Databases
+
+*.db
+*.sqlite
+
+# Logs
+
+*.log
